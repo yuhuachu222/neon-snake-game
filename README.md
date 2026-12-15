@@ -103,7 +103,7 @@ PORT=8080 npm start
 
 ## 部署到 GitHub Pages
 
-專案已包含 [`.github/workflows/deploy-pages.yml`](.github/workflows/deploy-pages.yml)。將程式碼推送到 `main` 分支後，在 GitHub 儲存庫的 **Settings → Pages → Build and deployment** 將 Source 設為 **GitHub Actions**（或讓 workflow 自動啟用），之後每次推送都會自動重新部署。
+專案已包含 [`.github/workflows/deploy-pages.yml`](.github/workflows/deploy-pages.yml)。首次使用時，請在 GitHub 儲存庫的 **Settings → Pages → Build and deployment** 將 Source 設為 **GitHub Actions**；完成後，每次推送到 `main` 分支都會自動重新部署，也可以在 Actions 頁面手動執行 `Deploy to GitHub Pages`。
 
 網站網址格式為：`https://<你的 GitHub 帳號>.github.io/neon-snake-game/`
 
